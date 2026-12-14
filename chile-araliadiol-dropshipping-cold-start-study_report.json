@@ -863,5 +863,9 @@
       ],
       "conclusion": "L'étude conclut qu'Araliadiol possède des attributs cliniques supérieurs pour le marché chilien, notamment dans la gestion de la peau photo-vieillie et réactive causée par une exposition intense aux UV. Cependant, le modèle « Sans Stock Sans Livraison Automatique » souffre actuellement d'une friction structurelle sévère, comme en témoigne un NPS de -29,5. La déconnexion ne réside pas dans l'efficacité du produit, mais dans l'infrastructure opérationnelle : les planificateurs manquent de points de contact physiques pour valider la qualité et la clarté dans le partage des revenus. La remédiation immédiate nécessite un pivot vers des modèles de réalisation hybrides permettant l'accès aux échantillons sans risque de stock, couplés à des campagnes éducatives rigoureuses pour clarifier le statut réglementaire et la logique des commissions. Sans aborder l'obstacle de 85,5 % lié au manque d'échantillons physiques, la voie de démarrage à froid risque probablement de stagner malgré la forte performance Top-2-Box de 91,5 % de l'ingrédient dans les applications anti-inflammatoires."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
